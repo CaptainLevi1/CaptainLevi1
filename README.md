@@ -14,6 +14,12 @@
   <a href="https://github.com/CaptainLevi1?tab=repositories"><img src="https://img.shields.io/github/followers/CaptainLevi1?label=%D0%9F%D0%BE%D0%B4%D0%BF%D0%B8%D1%81%D1%87%D0%B8%D0%BA%D0%B8&style=flat-square&color=10B981&labelColor=0D1117&logo=github" alt="Подписчики"/></a>
 </p>
 
+<p align="center">
+  <a href="https://t.me/WhiteManCHK"><img src="https://img.shields.io/badge/Telegram-WhiteManCHK-10B981?style=for-the-badge&logo=telegram&logoColor=white&labelColor=0D1117" alt="Telegram"/></a>
+  <a href="https://vk.com/d_gallagher_0"><img src="https://img.shields.io/badge/VK-d__gallagher__0-10B981?style=for-the-badge&logo=vk&logoColor=white&labelColor=0D1117" alt="VK"/></a>
+  <a href="https://steamcommunity.com/profiles/76561199090863149/"><img src="https://img.shields.io/badge/Steam-%D0%BF%D1%80%D0%BE%D1%84%D0%B8%D0%BB%D1%8C-10B981?style=for-the-badge&logo=steam&logoColor=white&labelColor=0D1117" alt="Steam"/></a>
+</p>
+
 <img src="assets/divider.svg" width="100%"/>
 
 ## ⚔️ Обо мне
@@ -24,7 +30,8 @@
 - 🛡️ **Защитное программирование** — валидация на клиенте и сервере, хэширование паролей (bcrypt), JWT и сессии, защита от перебора пароля, транзакции и аудит-логи.
 - ⚡ **Оптимизация** — переписываю наивный поиск O(N²) на индексы PostgreSQL + `LIMIT/OFFSET` и подтверждаю результат бенчмарком.
 - 🤝 **Команда и Git** — делаю проекты в команде по курсу МДК.02.01 «Технология разработки ПО» (гр. 481).
-- 🎮 **Вне кода** — игры, моддинг (Lua-скрипты для Half-Life: Alyx) и аниме.
+- 🎮 **Вне кода** — игры ([Steam](https://steamcommunity.com/profiles/76561199090863149/)), моддинг (Lua-скрипты для Half-Life: Alyx) и аниме.
+- 📬 **Связь** — [Telegram](https://t.me/WhiteManCHK) · [VK](https://vk.com/d_gallagher_0).
 - 🎯 **Девиз:** *«Пиши чистый код и не оставляй багам ни единого шанса»*.
 
 <img src="assets/divider.svg" width="100%"/>
