@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="150" viewBox="0 0 1200 150" role="img" aria-label="Wings of Freedom">
+<defs><linearGradient id="w" x1="0" x2="1"><stop offset="0" stop-color="#064E3B"/><stop offset="1" stop-color="#10B981"/></linearGradient></defs>
+<style>.a{animation:wv 7s ease-in-out infinite alternate}.b{animation:wv 9s ease-in-out infinite alternate-reverse}@keyframes wv{from{transform:translateX(0)}to{transform:translateX(-200px)}}.blink{animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}</style>
+<g class="b" opacity=".35"><path d="M0 95 Q150 60 300 95 T600 95 T900 95 T1200 95 T1500 95 V150 H0Z" fill="url(#w)"/></g>
+<g class="a" opacity=".7"><path d="M0 115 Q150 85 300 115 T600 115 T900 115 T1200 115 T1500 115 V150 H0Z" fill="url(#w)"/></g>
+<text x="600" y="44" text-anchor="middle" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="22" font-weight="700" fill="#D1FAE5">自由の翼 · Wings of Freedom</text>
+<text x="600" y="72" text-anchor="middle" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="13" fill="#34D399">git commit -m "спасибо, что заглянул"<tspan class="blink"> ▌</tspan></text>
+</svg>

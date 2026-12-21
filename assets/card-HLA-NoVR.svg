@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="150" viewBox="0 0 1220 150" role="img" aria-label="HLA-NoVR">
+<defs><linearGradient id="bg" x1="0" x2="1"><stop offset="0" stop-color="#0D0A1A"/><stop offset=".6" stop-color="#07100C"/><stop offset="1" stop-color="#040806"/></linearGradient></defs>
+<style>.pulse{animation:p 2.4s ease-in-out infinite}@keyframes p{0%,100%{opacity:.4}50%{opacity:1}}</style>
+<rect x="1" y="1" width="1218" height="148" rx="18" fill="url(#bg)" stroke="#6366F1" stroke-opacity=".55" stroke-width="1.5"/>
+<text x="40" y="104" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="78" font-weight="800" fill="#6366F1" fill-opacity=".25">λ</text>
+<text x="120" y="44" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12" letter-spacing="2" fill="#A5B4FC">🎮 SIDE QUEST · МОДДИНГ · FORK · 14.04.2023 — ПЕРВЫЙ РЕПОЗИТОРИЙ</text>
+<text x="120" y="84" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="30" font-weight="800" fill="#F5F3FF">HLA-NoVR</text>
+<text x="300" y="84" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="16" fill="#C7D2FE">NoVR Script for Half-Life: Alyx — прохождение Alyx без VR-шлема</text>
+<text x="120" y="118" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12.5" fill="#9CA3AF">Lua 90.8%  ·  GAP 9.2%  ·  Batchfile 0.1%</text>
+<circle cx="1150" cy="75" r="9" fill="#6366F1" class="pulse"/>
+<text x="1130" y="80" text-anchor="end" font-family="'JetBrains Mono','Fira Code','Cascadia Code',Consolas,monospace" font-size="12" fill="#A5B4FC">HLA-NoVR ↗</text>
+</svg>
